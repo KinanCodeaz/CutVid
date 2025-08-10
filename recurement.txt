@@ -1,0 +1,6 @@
+Python 3.8+
+PyQt5
+moviepy
+pydub
+ffmpeg
+numpy
